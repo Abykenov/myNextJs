@@ -1,11 +1,10 @@
-import Header from "./Components/Header";
-import Navbar from "./Components/Navbar";
+
+import ProfileCard from "./Components/ProfileCard";
 
 export default function Home() {
   return (
-  <div>
-     <Header title="Welcome"/>
-  <Navbar name="Aibek" age="25" />
-  </div>
+    <main className="profile-main">
+      <ProfileCard />
+    </main>
   );
 }

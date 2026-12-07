@@ -1,17 +1,23 @@
-import "./globals.css";
-import Header from "./Components/Header";
 
-type HeaderProps = {
-  title: string;
+import "./globals.css";
+import "./profile.css";
+
+import Header from "./Components/Header";
+import type { ReactNode } from "react";
+
+type RootLayoutProps = {
+  children: ReactNode;
 };
 
-export default function Rootlayout({children}: LayoutProps<"/">){
+export default function RootLayout({
+  children,
+}: RootLayoutProps) {
   return (
     <html lang="en">
-    <body className="min-h-full flex flex-col">
-      <Header title=""/>
-      {children}
-    </body>
+      <body>
+        <Header title="My Website" />
+        {children}
+      </body>
     </html>
-  )
+  );
 }

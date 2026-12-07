@@ -1,14 +1,11 @@
-type NavbarProps ={
-    name: string;
-    age: string;
-};
 
-export default function Navbar(props: NavbarProps){
-    return(
-        <div>
-            <h1>
-                Салам {props.name} and his age {props.age}
-            </h1>
-        </div>
-    )
+export default function Navbar() {
+  return (
+    <nav className="navbar">
+      <a href="/">Home</a>
+      <a href="#profile">Profile</a>
+      <a href="#about">About</a>
+      <a href="mailto:example@gmail.com">Contact</a>
+    </nav>
+  );
 }
