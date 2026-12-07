@@ -82,3 +82,52 @@ body {
   }
 }
 
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title {
+    color: rgb(187, 170, 22);
+    font-size: 32px;
+}
+
+.input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+.button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: rgb(199, 107, 20);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title {
+    color: rgb(16, 216, 83);
+    font-size: 32px;
+}
+
+.input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+.button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: rgb(43, 74, 109);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
